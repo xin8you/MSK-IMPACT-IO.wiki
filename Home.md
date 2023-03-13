@@ -1,0 +1,1 @@
+Chowell, D., Yoo, SK., Valero, C. et al. Improved prediction of immune checkpoint blockade efficacy across multiple cancer types. Nat Biotechnol 40, 499–506 (2022). https://doi.org/10.1038/s41587-021-01070-8
